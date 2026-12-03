@@ -6,7 +6,7 @@ quantum mechanics. Each project has its own folder with a README (governing equa
 why the method fits the problem, what the result means), a command-line interface, its
 code, and where relevant its data, figures and an accuracy study.
 
-These are a couple of projects I made during university, later cleaned up, fixed and tested.
+These are projects I made during university, later cleaned up, fixed and tested.
 
 **Author:** David Guo  ·  **License:** [MIT](LICENSE)
 
